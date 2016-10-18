@@ -51,7 +51,7 @@ connection
 Options connection
 -------------------
 
-* [connection.client](#client-connection]
+* [connection.client](#client-connection)
 * connection.remoteAddress has been set by websocket. this value return client ip
 * connection.webSocketVersion has been set by websocket. this value return client websocket version
 
